@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "apiwings"
+version = "0.1.0"
+description = "Python client for the APIWings social media publishing API"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [{ name = "LV Tech Labs, S.L.U. (APIWings)", email = "support@apiwings.com" }]
+requires-python = ">=3.9"
+dependencies = []
+keywords = ["apiwings", "social media", "api", "instagram", "tiktok", "linkedin", "youtube", "bluesky"]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Operating System :: OS Independent",
+  "Typing :: Typed",
+]
+
+[project.urls]
+Homepage = "https://apiwings.com"
+Documentation = "https://apiwings.com/docs"
+Source = "https://github.com/apiwings/apiwings-python"
+Issues = "https://github.com/apiwings/apiwings-python/issues"
+
+[project.optional-dependencies]
+test = ["pytest>=7"]
+
+[tool.setuptools]
+packages = ["apiwings"]
+
+[tool.setuptools.package-data]
+apiwings = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]
