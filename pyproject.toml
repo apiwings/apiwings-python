@@ -9,7 +9,7 @@ description = "Python client for the APIWings social media publishing API"
 readme = "README.md"
 license = { text = "MIT" }
 authors = [{ name = "LV Tech Labs, S.L.U. (APIWings)", email = "support@apiwings.com" }]
-requires-python = ">=3.9"
+requires-python = ">=3.10"
 dependencies = []
 keywords = ["apiwings", "social media", "api", "instagram", "tiktok", "linkedin", "youtube", "bluesky"]
 classifiers = [
