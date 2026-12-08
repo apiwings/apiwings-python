@@ -1,6 +1,6 @@
 # apiwings (Python)
 
-Python client for the [APIWings](https://apiwings.com) API: publish to Instagram, Facebook, Threads, LinkedIn, TikTok, YouTube, Bluesky, X and Pinterest with one request. Standard library only (no dependencies), Python 3.9 or later. Responses are the API's JSON as plain dicts, so the [API reference](https://apiwings.com/docs/api) is the documentation.
+Python client for the [APIWings](https://apiwings.com) API: publish to Instagram, Facebook, Threads, LinkedIn, TikTok, YouTube, Bluesky, X and Pinterest with one request. Standard library only (no dependencies), Python 3.10 or later. Responses are the API's JSON as plain dicts, so the [API reference](https://apiwings.com/docs/api) is the documentation.
 
 ```bash
 pip install apiwings
